@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Clínica Odontológica Premium | Agendamento Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f6f7fb;
+  color:#111827;
+  line-height:1.6;
+}
+a{text-decoration:none}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:
+    linear-gradient(180deg,rgba(2,6,23,.75),rgba(2,6,23,.55)),
+    url("https://images.unsplash.com/photo-1588776814546-1ffcf47267a5");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px;
+}
+.hero-box{
+  max-width:780px;
+}
+.hero h1{
+  color:#fff;
+  font-size:48px;
+  margin-bottom:15px;
+}
+.hero p{
+  color:#e5e7eb;
+  font-size:19px;
+  margin-bottom:35px;
+}
+.btn{
+  background:#2563eb;
+  color:#fff;
+  padding:18px 42px;
+  border-radius:50px;
+  font-weight:600;
+  font-size:16px;
+  display:inline-block;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 20px;
+}
+.container{
+  max-width:1200px;
+  margin:auto;
+}
+
+/* TRUST */
+.trust{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+  text-align:center;
+}
+.trust div{
+  background:#fff;
+  padding:35px;
+  border-radius:22px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+.trust h3{
+  font-size:34px;
+  color:#2563eb;
+}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+.card{
+  background:#fff;
+  padding:40px;
+  border-radius:24px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+.card h3{margin-bottom:10px}
+.card p{
+  color:#4b5563;
+  font-size:15px;
+  margin-bottom:22px;
+}
+.card button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:40px;
+  background:#2563eb;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* BENEFITS */
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+.benefits div{
+  background:#020617;
+  color:#e5e7eb;
+  padding:35px;
+  border-radius:24px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+.testimonial{
+  background:#fff;
+  padding:35px;
+  border-radius:24px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+  font-size:15px;
+}
+
+/* CTA */
+.cta{
+  background:#2563eb;
+  color:#fff;
+  text-align:center;
+}
+.cta h2{margin-bottom:20px}
+
+/* FOOTER */
+footer{
+  background:#020617;
+  color:#94a3b8;
+  text-align:center;
+  padding:40px 20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-box">
+    <h1>Clínica Odontológica Premium</h1>
+    <p>Atendimento humanizado, tecnologia moderna e agendamento rápido pelo WhatsApp.</p>
+    <a class="btn" href="https://wa.me/5598999999999" target="_blank">
+      Agendar avaliação
+    </a>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section>
+  <div class="container trust">
+    <div><h3>+15</h3><p>Anos de experiência</p></div>
+    <div><h3>+8.000</h3><p>Pacientes atendidos</p></div>
+    <div><h3>Excelência</h3><p>Atendimento personalizado</p></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <div class="container">
+    <h2 style="text-align:center;margin-bottom:50px;">Tratamentos</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Avaliação Completa</h3>
+        <p>Diagnóstico detalhado para definir o melhor plano de tratamento.</p>
+        <button onclick="wpp('Avaliação odontológica')">Agendar</button>
+      </div>
+      <div class="card">
+        <h3>Clareamento Dental</h3>
+        <p>Procedimento seguro com resultados naturais e duradouros.</p>
+        <button onclick="wpp('Clareamento dental')">Agendar</button>
+      </div>
+      <div class="card">
+        <h3>Implantes</h3>
+        <p>Reabilitação funcional e estética com tecnologia avançada.</p>
+        <button onclick="wpp('Implantes dentários')">Agendar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section style="background:#020617;">
+  <div class="container">
+    <h2 style="text-align:center;color:#fff;margin-bottom:50px;">Por que escolher nossa clínica</h2>
+    <div class="benefits">
+      <div>✔ Atendimento exclusivo e sem pressa</div>
+      <div>✔ Tecnologia de última geração</div>
+      <div>✔ Profissionais altamente qualificados</div>
+      <div>✔ Agendamento simples pelo WhatsApp</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="container">
+    <h2 style="text-align:center;margin-bottom:50px;">O que dizem nossos pacientes</h2>
+    <div class="testimonials">
+      <div class="testimonial">“Clínica impecável, atendimento de alto nível.”</div>
+      <div class="testimonial">“Desde o primeiro contato até o tratamento, tudo excelente.”</div>
+      <div class="testimonial">“Confiança total, recomendo sem dúvidas.”</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Pronto para cuidar do seu sorriso?</h2>
+    <a class="btn" href="https://wa.me/5598999999999" target="_blank">
+      Agendar pelo WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  Landing page demonstrativa • Modelo premium para clínicas odontológicas
+</footer>
+
+<script>
+function wpp(servico){
+  const msg = `Olá! Gostaria de agendar ${servico}.`;
+  window.open(
+    `https://wa.me/5598999999999?text=${encodeURIComponent(msg)}`,
+    '_blank'
+  );
+}
+</script>
+
+</body>
+</html>
